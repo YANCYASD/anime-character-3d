@@ -1,7 +1,7 @@
 {
   "example": true,
-  "space": "world, Y up, +Z toward front camera, meters",
-  "rest_pose": "spread",
+  "space": null,
+  "rest_pose": null,
   "joints": [
     {
       "name": "UpperArm.L",
@@ -22,9 +22,16 @@
       "length_to_child": null
     }
   ],
-  "poses": {
-    "spread": {},
-    "arms_down": {}
-  },
-  "notes": "填写整棵树，姿势以每个关节的局部 xyzw 四元数记录"
+  "poses": {},
+  "notes": "按工程填写空间、单位、轴向、手系、静止姿势与实际骨架。旋转注明欧拉顺序及角度单位、四元数分量顺序或矩阵布局。按姿势名与关节名记录变换。示例关节仅展示字段。",
+  "length_unit": null,
+  "up_axis": null,
+  "character_forward": null,
+  "handedness": null,
+  "rotation": {
+    "representation": null,
+    "order": null,
+    "unit": null,
+    "space": null
+  }
 }

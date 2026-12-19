@@ -1,6 +1,8 @@
 # Anime Character 3D · 日系赛璐璐角色建模
 
-一个面向 Codex 的中文 Skill，用于从角色原画、三视图或已有 Three.js 工程出发，分阶段制作、迭代和验收 3D 角色。附带可独立运行的测量和 GLB 检查工具。
+面向 Codex 的中文角色建模 Skill。根据原画、三视图或已有工程，分阶段制作、迭代和验收 3D 角色。核心流程独立于建模软件，沿用当前工程的坐标、单位、骨架和交付格式。
+
+可以在 Blender、Maya、3ds Max、ZBrush、Cinema 4D、Houdini 或自研工具的工作流中参考同一套验收标准。实际可执行的操作取决于软件功能和当前连接。Skill 本身不提供这些软件的控制插件。详见 [跨软件工作方式](skills/anime-character-3d/references/workflow.md)。
 
 ## 安装
 
@@ -8,7 +10,7 @@
 
 在 Codex 新会话中附上参考图，输入以下示例。
 
-> 使用 $anime-character-3d，根据这组三视图在 Three.js 中制作角色。先标出骨骼关节，做好白模和试弯检查，再制作脸、头发与服装。保留可编辑工程和验收对照。
+> 使用 $anime-character-3d，根据这组三视图，沿用当前工程制作角色。先标出骨骼关节，做好白模和试弯检查，再制作脸、头发与服装。保留可编辑工程和验收对照。
 
 也可以只做一次局部评审。
 
@@ -24,7 +26,9 @@
 
 [完整 Skill](skills/anime-character-3d/SKILL.md) · [制作案例与来源](skills/anime-character-3d/references/cases.md) · [记录模板](skills/anime-character-3d/assets) · [验收与工具说明](skills/anime-character-3d/references/verification.md)
 
-## 运行检查
+## 可选工具
+
+通用流程可使用原生工程、测量记录和多角度截图。仅在需要时运行对应脚本，详见 [工具与格式说明](skills/anime-character-3d/references/tools.md)。
 
 在仓库根目录使用 Python 3.10 或更高版本。Python 脚本仅依赖标准库。
 
@@ -37,4 +41,4 @@ python scripts/inspect_glb.py --deep --compare rest.glb arms-down.glb
 
 测量模板含演示数据。使用自己的投影坐标替换示例，并将两个 GLB 文件名换成实际路径。深度检查面向内嵌、未压缩的三角网格。接缝、分件和视觉还原度需结合源工程判断。
 
-网页多角度截图另需 Node.js、playwright-core、Chrome 和页面适配接口，详见验收说明。仓库仅包含 Skill、模板、脚本和测试，案例以来源链接提供。
+网页多角度截图另需 Node.js、playwright-core、Chrome 和页面适配接口，详见工具与格式说明。仓库仅包含 Skill、模板、脚本和测试，案例以来源链接提供。

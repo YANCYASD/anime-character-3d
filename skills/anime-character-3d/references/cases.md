@@ -14,7 +14,7 @@
 团队将脸部建模基准从斜面转为正面，统一以瞳孔中心定眼高，并用修改画反馈造型。先在无发正脸标瞳心、眉峰、下颌角。固定眼高转至侧面，标出鼻尖、上下唇和颏点再改深度。别用缩窄整张脸来补侧眼过宽。
 
 **《宝石之国》与《怪物弹珠 THE MOVIE 空之彼方》Orange** · [CGWORLD 工作室技术交流，第二页](https://cgworld.jp/feature/202002-atsuc2019-03-2.html)  
-Orange 介绍了 Camera-O-Matic，按摄影机角度、焦距驱动预设形态。基础头模验收后，在网页端用头部局部观察向量试验近眼和远眼修形。固定相机转头，再固定头转相机，对照两组相同相对角度。正交相机用平行视线。检查微笑和闭眼叠加，保留禁用开关。
+Orange 介绍了 Camera-O-Matic，按摄影机角度、焦距驱动预设形态。基础头模验收后，在支持视角驱动的环境中用头部局部观察向量试验近眼和远眼修形。固定相机转头，再固定头转相机，对照两组相同相对角度。正交相机用平行视线。检查微笑和闭眼叠加，保留禁用开关。
 
 **《降世神通》阿祖拉，社区重塑** · [80 Level 发束制作拆解](https://80.lv/articles/recreating-azula-in-3d-in-zbrush-and-substance-painter)  
 作者以大中小层次控制细发的复杂度。借鉴分组方法即可。先只开主发束，用纯黑剪影看刘海与后颈，随后打开次级分叉，最后检查细丝是否破坏额前留白。记录每层开关前后的同角度截图。
@@ -27,7 +27,7 @@ Orange 介绍了 Camera-O-Matic，按摄影机角度、焦距驱动预设形态�
 ## G5–G6 绑定和赛璐璐
 
 **VRM Consortium，Seed-san 与 Constraint Twist** · [样例能力表](https://github.com/vrm-c/vrm-specification/blob/master/samples/README.md) · [pixiv/three-vrm 加载示例](https://github.com/pixiv/three-vrm)  
-Constraint Twist 展示 Roll、Aim 约束与骨骼视线，Seed-san 包括表情视线、旋转约束等。分开测试前臂扭转、眼睛跟随和头发弹性。若项目仅用普通 GLB，明确哪些逻辑由网页重建，勿假定存在 VRM 扩展。
+Constraint Twist 展示 Roll、Aim 约束与骨骼视线，Seed-san 包括表情视线、旋转约束等。分开测试前臂扭转、眼睛跟随和头发弹性。若项目仅用普通 GLB，明确哪些逻辑由接收端重建，勿假定存在 VRM 扩展。
 
 **《罪恶装备 Xrd》Arc System Works** · [GDC 演讲](https://www.gdcvault.com/play/1022031/Guilty-Gear-Xrd-s-Art) · [讲稿，角色制作部分](https://media.gdcvault.com/gdc2015/presentations/Motomura_Junya_GuiltyGearXrd.pdf#page=16)  
 团队利用顶点法线、顶点色与 UV 控制画面，并介绍了沿法线扩壳描边。复制一份材质调试视图，同机位对照原法线与编辑法线，再旋转灯光。若脸颊暗块消失且下颌轮廓保持，可保留法线调整。检查扩壳有没有穿过眼白、发缝和手指。演讲中的面数只属于该项目。
