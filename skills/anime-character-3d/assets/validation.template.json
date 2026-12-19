@@ -1,0 +1,77 @@
+{
+  "version": "",
+  "checks": [
+    {
+      "stage": "G1",
+      "status": "untested",
+      "view": "",
+      "pose": "",
+      "baseline": "",
+      "observed": "",
+      "evidence": [],
+      "fix": "",
+      "retest": "",
+      "remaining": ""
+    },
+    {
+      "stage": "G2",
+      "status": "untested",
+      "view": "",
+      "pose": "",
+      "baseline": "",
+      "observed": "",
+      "evidence": [],
+      "fix": "",
+      "retest": "",
+      "remaining": ""
+    },
+    {
+      "stage": "G3",
+      "status": "untested",
+      "view": "",
+      "pose": "",
+      "baseline": "",
+      "observed": "",
+      "evidence": [],
+      "fix": "",
+      "retest": "",
+      "remaining": ""
+    },
+    {
+      "stage": "G4",
+      "status": "untested",
+      "view": "",
+      "pose": "",
+      "baseline": "",
+      "observed": "",
+      "evidence": [],
+      "fix": "",
+      "retest": "",
+      "remaining": ""
+    },
+    {
+      "stage": "G5",
+      "status": "untested",
+      "view": "",
+      "pose": "",
+      "baseline": "",
+      "observed": "",
+      "evidence": [],
+      "fix": "",
+      "retest": "",
+      "remaining": ""
+    },
+    {
+      "stage": "G6",
+      "status": "untested",
+      "view": "",
+      "pose": "",
+      "baseline": "",
+      "observed": "",
+      "evidence": [],
+      "fix": "",
+      "retest": "",
+      "remaining": ""
+    }
+  ]
+}

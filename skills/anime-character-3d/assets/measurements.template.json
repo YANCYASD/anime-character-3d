@@ -1,0 +1,71 @@
+{
+  "example": true,
+  "views": [
+    {
+      "view": "front",
+      "pose": "spread",
+      "size_px": [
+        1000,
+        1200
+      ],
+      "scale_basis": "sole_to_crown",
+      "default_limit": 0.01,
+      "limits": {
+        "eyeL": 0.003
+      },
+      "status": {
+        "eyeL": "visible",
+        "wristL": "visible",
+        "hipL": "inferred"
+      },
+      "reference": {
+        "origin": [
+          500,
+          1100
+        ],
+        "height_px": 1000,
+        "points": {
+          "eyeL": [
+            530,
+            200
+          ],
+          "wristL": [
+            700,
+            580
+          ],
+          "hipL": [
+            550,
+            620
+          ]
+        }
+      },
+      "render": {
+        "origin": [
+          250,
+          550
+        ],
+        "height_px": 500,
+        "points": {
+          "eyeL": [
+            265,
+            100
+          ],
+          "wristL": [
+            352,
+            290
+          ]
+        }
+      }
+    }
+  ],
+  "dimensions": [
+    {
+      "name": "head_depth",
+      "value": null,
+      "unit": "height",
+      "source_view": "side",
+      "status": "inferred",
+      "adjustment": 0
+    }
+  ]
+}

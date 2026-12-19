@@ -1,0 +1,30 @@
+{
+  "example": true,
+  "space": "world, Y up, +Z toward front camera, meters",
+  "rest_pose": "spread",
+  "joints": [
+    {
+      "name": "UpperArm.L",
+      "parent": "Shoulder.L",
+      "center": null,
+      "axis_local": null,
+      "range_deg": null,
+      "source": "inferred",
+      "length_to_child": null
+    },
+    {
+      "name": "Forearm.L",
+      "parent": "UpperArm.L",
+      "center": null,
+      "axis_local": null,
+      "range_deg": null,
+      "source": "inferred",
+      "length_to_child": null
+    }
+  ],
+  "poses": {
+    "spread": {},
+    "arms_down": {}
+  },
+  "notes": "填写整棵树，姿势以每个关节的局部 xyzw 四元数记录"
+}

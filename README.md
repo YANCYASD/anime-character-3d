@@ -1,0 +1,40 @@
+# Anime Character 3D · 日系赛璐璐角色建模
+
+一个面向 Codex 的中文 Skill，用于从角色原画、三视图或已有 Three.js 工程出发，分阶段制作、迭代和验收 3D 角色。附带可独立运行的测量和 GLB 检查工具。
+
+## 安装
+
+下载仓库或运行 `git clone https://github.com/YANCYASD/anime-character-3d.git`。将 [skills/anime-character-3d](skills/anime-character-3d) 整个目录复制到 `~/.codex/skills/` 下。Windows 用户可使用 `%USERPROFILE%\.codex\skills\`。如果已安装同名 Skill，请先保留自己的修改。
+
+在 Codex 新会话中附上参考图，输入以下示例。
+
+> 使用 $anime-character-3d，根据这组三视图在 Three.js 中制作角色。先标出骨骼关节，做好白模和试弯检查，再制作脸、头发与服装。保留可编辑工程和验收对照。
+
+也可以只做一次局部评审。
+
+> 使用 $anime-character-3d，检查侧面刘海与眼睛的遮挡，比较展臂和垂臂时的袖章。先给出偏差与修复建议。
+
+## 制作流程
+
+| 阶段 | 内容 |
+| --- | --- |
+| G1–G2 | [测量、骨架与人体白模](skills/anime-character-3d/references/body.md) |
+| G3 | [脸、眼睛与分层发束](skills/anime-character-3d/references/face-hair.md) · [手与足](skills/anime-character-3d/references/hands-feet.md) |
+| G4–G6 | [服装贴合、骨骼绑定与赛璐璐着色](skills/anime-character-3d/references/finish.md) |
+
+[完整 Skill](skills/anime-character-3d/SKILL.md) · [制作案例与来源](skills/anime-character-3d/references/cases.md) · [记录模板](skills/anime-character-3d/assets) · [验收与工具说明](skills/anime-character-3d/references/verification.md)
+
+## 运行检查
+
+在仓库根目录使用 Python 3.10 或更高版本。Python 脚本仅依赖标准库。
+
+```sh
+cd skills/anime-character-3d
+python -B -m unittest discover -s tests
+python scripts/compare_landmarks.py assets/measurements.template.json
+python scripts/inspect_glb.py --deep --compare rest.glb arms-down.glb
+```
+
+测量模板含演示数据。使用自己的投影坐标替换示例，并将两个 GLB 文件名换成实际路径。深度检查面向内嵌、未压缩的三角网格。接缝、分件和视觉还原度需结合源工程判断。
+
+网页多角度截图另需 Node.js、playwright-core、Chrome 和页面适配接口，详见验收说明。仓库仅包含 Skill、模板、脚本和测试，案例以来源链接提供。
