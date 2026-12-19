@@ -20,8 +20,8 @@
 
 | 阶段 | 内容 |
 | --- | --- |
-| G1–G2 | [测量、骨架与人体白模](skills/anime-character-3d/references/body.md) |
-| G3 | [脸、眼睛与分层发束](skills/anime-character-3d/references/face-hair.md) · [手与足](skills/anime-character-3d/references/hands-feet.md) |
+| G1–G2 | [测量、骨架与人体白模](skills/anime-character-3d/references/body.md) · [手足分节和试弯](skills/anime-character-3d/references/hands-feet.md) · [白模复核与返工定位](skills/anime-character-3d/references/g2-review.md) |
+| G3 | [脸、眼睛与分层发束](skills/anime-character-3d/references/face-hair.md) |
 | G4–G6 | [服装贴合、骨骼绑定与赛璐璐着色](skills/anime-character-3d/references/finish.md) |
 
 [完整 Skill](skills/anime-character-3d/SKILL.md) · [制作案例与来源](skills/anime-character-3d/references/cases.md) · [记录模板](skills/anime-character-3d/assets) · [验收与工具说明](skills/anime-character-3d/references/verification.md)
@@ -40,5 +40,7 @@ python scripts/inspect_glb.py --deep --compare rest.glb arms-down.glb
 ```
 
 测量模板含演示数据。使用自己的投影坐标替换示例，并将两个 GLB 文件名换成实际路径。深度检查面向内嵌、未压缩的三角网格。接缝、分件和视觉还原度需结合源工程判断。
+
+需要独立控制手指或脚趾时，可用[试弯模板](skills/anime-character-3d/assets/joint-probes.template.json)记录表面实测值，再用 `python scripts/check_joint_probes.py probes.json` 检查漏测、相邻末端误动与复位偏差。
 
 网页多角度截图另需 Node.js、playwright-core、Chrome 和页面适配接口，详见工具与格式说明。仓库仅包含 Skill、模板、脚本和测试，案例以来源链接提供。

@@ -23,7 +23,7 @@
     }
   ],
   "poses": {},
-  "notes": "按工程填写空间、单位、轴向、手系、静止姿势与实际骨架。旋转注明欧拉顺序及角度单位、四元数分量顺序或矩阵布局。按姿势名与关节名记录变换。示例关节仅展示字段。",
+  "notes": "按工程填写空间、单位、轴向、手系、静止姿势与实际骨架。旋转注明欧拉顺序及角度单位、四元数分量顺序或矩阵布局。按姿势名与关节名记录变换。示例关节仅展示字段。 可选 chains 按部位填 static、shared 或 independent。segments 按近端到远端列出实际关节，另在 joints 中逐节记录中心、轴、长度和来源。end_locator 仅表示末端定位。",
   "length_unit": null,
   "up_axis": null,
   "character_forward": null,
@@ -33,5 +33,20 @@
     "order": null,
     "unit": null,
     "space": null
-  }
+  },
+  "chains": [
+    {
+      "region": "第二趾.L",
+      "mode": "independent",
+      "parent": "Ball.L",
+      "segments": [
+        "Toe2_1.L",
+        "Toe2_2.L",
+        "Toe2_3.L"
+      ],
+      "end_locator": "Toe2_End.L",
+      "surface_probe": "第二趾末端表面点组",
+      "basis": "示例，按项目动作需要取舍"
+    }
+  ]
 }

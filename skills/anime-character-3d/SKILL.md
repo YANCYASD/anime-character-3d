@@ -22,12 +22,14 @@ description: 跨软件角色建模工作流。根据原画、三视图或已有�
 | 阶段 | 制作与必查条件 | 可查验的结果 |
 |---|---|---|
 | G1 原画分析 | [标定与骨架](references/body.md) 统一尺度，区分可见、推断和遮挡，正侧不同姿势共用骨长 | 测量表、关节叠图、误差与冲突记录 |
-| G2 骨架与白模 | [人体结构](references/body.md) 和 [手足](references/hands-feet.md) 先定支点与边流，关闭衣发五官、阴影和修形，检查衣下体积、网格连接、关节试弯 | 可编辑基础体、层级、灰模和线框证据 |
+| G2 骨架与白模 | 按 [白模复核](references/g2-review.md) 先核对 [全身比例和截面](references/body.md)，再定 [手足分节与活动需求](references/hands-feet.md)。按需用简模试弯，再精修和复测。关闭衣发、五官附件、阴影与修形 | 骨段依据、可编辑白模、局部对照、线框与适用动作证据 |
 | G3 角色特征 | [头脸与分层发束](references/face-hair.md) 及 [手足专项](references/hands-feet.md) 先验无发头模，后查侧眼与刘海遮挡 | 同尺度多角度局部图、各层开关 |
 | G4 服装 | [裁片与贴合](references/finish.md) 从底模取间隙，独立衣层，测袖章附着和动作穿插 | 裁片、内外层与两种以上适用姿势 |
 | G5 绑定 | [拓扑与姿势](references/finish.md) 查权重、关节轴、形变与复位 | 静止姿势、动作测试与保存复核 |
 | G6 渲染 | [赛璐璐表现](references/finish.md) 分开测试转灯、转头、转镜头与修形开关 | 同机位对照、目标环境复核与局限 |
 
+白模同一部位反复精修仍不自然时，先按 [G2 排查表](references/g2-review.md) 复现最明显的角度，找出偏差最早出现在哪一步。先做能区分原因的小实验，再决定是否加密、改骨或重布线。
+
 ## 验收和交付
 
-使用工程已有记录或选用 [测量模板](assets/measurements.template.json)、[骨架模板](assets/skeleton.template.json)、[验收模板](assets/validation.template.json)，替换示例值。保留可编辑母版，只按委托交付源工程、交换文件、运行成果或对照图。明确已实测、推断、未测和缺陷。需要数值测量、GLB 专项检查或网页截图时才读 [可选工具](references/tools.md)。
+使用工程已有记录或选用 [测量模板](assets/measurements.template.json)、[骨架模板](assets/skeleton.template.json)、[验收模板](assets/validation.template.json)，替换示例值。保留可编辑母版，只按委托交付源工程、交换文件、运行成果或对照图。明确已实测、推断、未测和缺陷。需要数值测量、逐节试弯记录检查、GLB 专项检查或网页截图时才读 [可选工具](references/tools.md)。

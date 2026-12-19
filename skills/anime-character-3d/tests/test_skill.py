@@ -12,6 +12,51 @@ from inspect_glb import inspect
 from geometry import screen, topology
 from rig import compare
 from compare_landmarks import measure
+from check_joint_probes import check
+
+
+class JointProbeTests(unittest.TestCase):
+    def setUp(self):
+        self.data = dict(unit="mm", layers=["control", "preview"], joints=["index", "thumb"],
+                         limits=dict(min_target=1, max_other=0.05, max_reset=0.01))
+        self.data["samples"] = [
+            dict(layer=layer, joint=joint, target=1, other=0.05, reset=0.01)
+            for layer in self.data["layers"] for joint in self.data["joints"]
+        ]
+
+    def test_complete_and_missing(self):
+        self.assertEqual(check(self.data)["status"], "pass")
+        self.data["samples"] = self.data["samples"][:2]
+        report = check(self.data)
+        self.assertEqual((report["status"], report["planned"], report["passed"]), ("untested", 4, 2))
+        self.assertEqual([r["layer"] for r in report["exceptions"]], ["preview", "preview"])
+
+    def test_motion_and_coverage(self):
+        for key, value in (("target", 0), ("other", 1), ("reset", 0.2)):
+            with self.subTest(key=key):
+                sample = dict(self.data["samples"][0], **{key: value})
+                report = check(dict(self.data, samples=[sample]))
+                self.assertEqual(report["status"], "fail")
+                self.assertEqual([r["status"] for r in report["exceptions"]], ["fail"]+["untested"]*3)
+                self.assertEqual(report["exceptions"][0][key], value)
+
+    def test_invalid_data(self):
+        for value in (True, -1, float("nan"), float("inf")):
+            with self.subTest(value=value), self.assertRaises(ValueError):
+                check(dict(self.data, samples=[dict(self.data["samples"][0], other=value)]))
+        sample = self.data["samples"][0]
+        for changes in (dict(joints=[]), dict(layers=["a", "a"]), dict(samples=[sample, sample]),
+                        dict(samples=[dict(sample, joint="locator")]),
+                        dict(limits=dict(self.data["limits"], min_target=0))):
+            with self.subTest(changes=changes), self.assertRaises(ValueError):
+                check(dict(self.data, **changes))
+
+    def test_example_never_passes(self):
+        example = json.loads((ROOT/"assets/joint-probes.template.json").read_text("utf8"))
+        with self.assertRaises(ValueError):
+            check(example)
+        del example["example"]
+        self.assertEqual(check(example)["status"], "untested")
 
 
 class Tests(unittest.TestCase):
