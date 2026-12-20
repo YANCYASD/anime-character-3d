@@ -1,4 +1,4 @@
 interface:
   display_name: "日系赛璐璐角色建模"
-  short_description: "跨软件完成原画测量、人体白模、分层造型、绑定与多角度验收"
-  default_prompt: "使用 $anime-character-3d，根据我提供的参考图和当前工程，分阶段制作可编辑、可绑定的赛璐璐角色并检查造型和变形。"
+  short_description: "跨软件规划角色特征、粗模预演、绑定与多角度验收，定位返工原因"
+  default_prompt: "使用 $anime-character-3d，根据参考图和当前工程，先识别关键特征，用粗模对照多视图和高风险动作，再分阶段完成可编辑、可绑定的赛璐璐角色。"

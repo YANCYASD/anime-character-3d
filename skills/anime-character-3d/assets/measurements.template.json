@@ -16,7 +16,10 @@
       "status": {
         "eyeL": "visible",
         "wristL": "visible",
-        "hipL": "inferred"
+        "hipL": "inferred",
+        "sole": "visible",
+        "crown": "visible",
+        "ankleL": "visible"
       },
       "reference": {
         "origin": [
@@ -36,6 +39,18 @@
           "hipL": [
             550,
             620
+          ],
+          "sole": [
+            500,
+            1100
+          ],
+          "crown": [
+            500,
+            100
+          ],
+          "ankleL": [
+            560,
+            1040
           ]
         }
       },
@@ -53,9 +68,24 @@
           "wristL": [
             352,
             290
+          ],
+          "sole": [
+            250,
+            550
+          ],
+          "crown": [
+            250,
+            50
+          ],
+          "ankleL": [
+            280,
+            520
           ]
         }
-      }
+      },
+      "id": "front-A",
+      "camera": "ortho-01",
+      "projection": "orthographic"
     }
   ],
   "dimensions": [
@@ -67,5 +97,14 @@
       "status": "inferred",
       "adjustment": 0
     }
-  ]
+  ],
+  "revision": "sheet-01",
+  "features": {
+    "jaw": {
+      "front-A": {
+        "status": "untested",
+        "evidence": ""
+      }
+    }
+  }
 }

@@ -2,6 +2,19 @@
   "version": "",
   "checks": [
     {
+      "stage": "G0",
+      "status": "untested",
+      "view": "",
+      "pose": "",
+      "baseline": "",
+      "observed": "",
+      "evidence": [],
+      "fix": "",
+      "retest": "",
+      "remaining": "",
+      "aspect": "特征优先级与风险"
+    },
+    {
       "stage": "G1",
       "status": "untested",
       "view": "",
@@ -76,6 +89,19 @@
       "layer": "",
       "worst_area": "",
       "regression": ""
+    },
+    {
+      "stage": "G2.5",
+      "status": "untested",
+      "view": "",
+      "pose": "",
+      "baseline": "",
+      "observed": "",
+      "evidence": [],
+      "fix": "",
+      "retest": "",
+      "remaining": "",
+      "aspect": "完整粗模与关键动作"
     },
     {
       "stage": "G3",
@@ -175,20 +201,70 @@
         {
           "case": "原问题",
           "status": "untested",
-          "evidence": []
+          "evidence": [],
+          "view_id": "",
+          "camera": "",
+          "pose": "",
+          "expression": "",
+          "frame": null,
+          "reference_revision": "",
+          "layers": []
         },
         {
-          "case": "邻近角度或动作",
+          "case": "邻近一侧",
           "status": "untested",
-          "evidence": []
+          "evidence": [],
+          "view_id": "",
+          "camera": "",
+          "pose": "",
+          "expression": "",
+          "frame": null,
+          "reference_revision": "",
+          "layers": []
+        },
+        {
+          "case": "邻近另一侧",
+          "status": "untested",
+          "evidence": [],
+          "view_id": "",
+          "camera": "",
+          "pose": "",
+          "expression": "",
+          "frame": null,
+          "reference_revision": "",
+          "layers": []
         },
         {
           "case": "已认可视图",
           "status": "untested",
-          "evidence": []
+          "evidence": [],
+          "view_id": "",
+          "camera": "",
+          "pose": "",
+          "expression": "",
+          "frame": null,
+          "reference_revision": "",
+          "layers": []
         }
       ],
-      "remaining": ""
+      "remaining": "",
+      "best_version": "",
+      "no_gain_rounds": 0,
+      "decision": "",
+      "next_hypothesis": ""
     }
-  ]
+  ],
+  "first_pass": {
+    "plan": "",
+    "reviewed_features": [],
+    "missing": [],
+    "protected_views": [],
+    "time_minutes": null
+  },
+  "outcome": {
+    "revisions_by_part": {},
+    "cross_stage_returns": null,
+    "regressions": null,
+    "total_minutes": null
+  }
 }

@@ -1,0 +1,49 @@
+{
+  "example": true,
+  "revision": "sheet-01",
+  "features": [
+    {
+      "id": "jaw",
+      "priority": "S",
+      "views": [
+        "front-A"
+      ],
+      "target": "颧部至下颌转折",
+      "risk": "正脸过窄",
+      "probe": "同尺度剪影叠加"
+    },
+    {
+      "id": "sleeve",
+      "priority": "A",
+      "views": [
+        "front-A"
+      ],
+      "target": "袖口投影",
+      "risk": "垂臂后漂移",
+      "probe": "抬臂与放下"
+    }
+  ],
+  "views": [
+    {
+      "id": "front-A",
+      "view": "front",
+      "pose": "spread",
+      "camera": "ortho-01",
+      "scale_basis": "sole_to_crown",
+      "limits": {
+        "eyeL": 0.003
+      },
+      "default_limit": 0.01,
+      "projection": "orthographic",
+      "fit": [
+        "sole",
+        "crown"
+      ],
+      "verify": {
+        "eyeL": "face",
+        "ankleL": "feet",
+        "wristL": "hands"
+      }
+    }
+  ]
+}

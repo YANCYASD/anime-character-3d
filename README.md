@@ -20,6 +20,7 @@
 
 | 阶段 | 内容 |
 | --- | --- |
+| G0、G2.5 | [辨识特征、完整粗模预演与最佳版本选择](skills/anime-character-3d/references/first-pass.md) |
 | G1–G2 | [测量、骨架与人体白模](skills/anime-character-3d/references/body.md) · [手足分节和试弯](skills/anime-character-3d/references/hands-feet.md) · [白模复核与返工定位](skills/anime-character-3d/references/g2-review.md) |
 | G3 | [脸、眼睛与分层发束](skills/anime-character-3d/references/face-hair.md) |
 | G4–G6 | [服装贴合、骨骼绑定与赛璐璐着色](skills/anime-character-3d/references/finish.md) |
@@ -31,16 +32,16 @@
 
 通用流程可使用原生工程、测量记录和多角度截图。仅在需要时运行对应脚本，详见 [工具与格式说明](skills/anime-character-3d/references/tools.md)。
 
-在仓库根目录使用 Python 3.10 或更高版本。Python 脚本仅依赖标准库。
+在仓库根目录使用 Python 3.10 或更高版本。核心检查仅依赖标准库。新增[七项自动化检查](skills/anime-character-3d/references/automation.md)，其中图像工具另需选装依赖。
 
 ```sh
 cd skills/anime-character-3d
 python -B -m unittest discover -s tests
-python scripts/compare_landmarks.py assets/measurements.template.json
+python scripts/check_coverage.py plan.json measurements.json
 python scripts/inspect_glb.py --deep --compare rest.glb arms-down.glb
 ```
 
-测量模板含演示数据。使用自己的投影坐标替换示例，并将两个 GLB 文件名换成实际路径。深度检查面向内嵌、未压缩的三角网格。接缝、分件和视觉还原度需结合源工程判断。
+从[首轮计划](skills/anime-character-3d/assets/first-pass.template.json)和[测量模板](skills/anime-character-3d/assets/measurements.template.json)分别制作 plan.json 和 measurements.json。替换示例、移除 example 标记，并将两个 GLB 文件名换成实际路径。深度检查面向内嵌、未压缩的三角网格。接缝、分件和视觉还原度需结合源工程判断。
 
 需要独立控制手指或脚趾时，可用[试弯模板](skills/anime-character-3d/assets/joint-probes.template.json)记录表面实测值，再用 `python scripts/check_joint_probes.py probes.json` 检查漏测、相邻末端误动与复位偏差。
 
