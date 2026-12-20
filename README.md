@@ -23,6 +23,7 @@
 | G1–G2 | [测量、骨架与人体白模](skills/anime-character-3d/references/body.md) · [手足分节和试弯](skills/anime-character-3d/references/hands-feet.md) · [白模复核与返工定位](skills/anime-character-3d/references/g2-review.md) |
 | G3 | [脸、眼睛与分层发束](skills/anime-character-3d/references/face-hair.md) |
 | G4–G6 | [服装贴合、骨骼绑定与赛璐璐着色](skills/anime-character-3d/references/finish.md) |
+| G7（按需） | [动态展示、跨软件交付与解压复验](skills/anime-character-3d/references/delivery.md) |
 
 [完整 Skill](skills/anime-character-3d/SKILL.md) · [制作案例与来源](skills/anime-character-3d/references/cases.md) · [记录模板](skills/anime-character-3d/assets) · [验收与工具说明](skills/anime-character-3d/references/verification.md)
 

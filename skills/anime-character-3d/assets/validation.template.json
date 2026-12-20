@@ -124,6 +124,71 @@
       "fix": "",
       "retest": "",
       "remaining": ""
+    },
+    {
+      "stage": "G7",
+      "status": "untested",
+      "view": "",
+      "pose": "",
+      "baseline": "",
+      "observed": "",
+      "evidence": [],
+      "fix": "",
+      "retest": "",
+      "remaining": "",
+      "aspect": "动态展示",
+      "target": "",
+      "source_version": "",
+      "artifact": "",
+      "limitations": []
+    },
+    {
+      "stage": "G7",
+      "status": "untested",
+      "view": "",
+      "pose": "",
+      "baseline": "",
+      "observed": "",
+      "evidence": [],
+      "fix": "",
+      "retest": "",
+      "remaining": "",
+      "aspect": "接收端重开与分包",
+      "target": "",
+      "source_version": "",
+      "artifact": "",
+      "limitations": []
+    }
+  ],
+  "revision_cases": [
+    {
+      "issue": "",
+      "approved_version": "",
+      "reference_revision": "",
+      "view": "",
+      "projection": "",
+      "pose": "",
+      "layers": [],
+      "first_failing_layer": "",
+      "change": "",
+      "retests": [
+        {
+          "case": "原问题",
+          "status": "untested",
+          "evidence": []
+        },
+        {
+          "case": "邻近角度或动作",
+          "status": "untested",
+          "evidence": []
+        },
+        {
+          "case": "已认可视图",
+          "status": "untested",
+          "evidence": []
+        }
+      ],
+      "remaining": ""
     }
   ]
 }
