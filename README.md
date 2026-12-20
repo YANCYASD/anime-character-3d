@@ -20,6 +20,7 @@
 
 | 阶段 | 内容 |
 | --- | --- |
+| G0 原图检查 | [初始视角、投影与透视冲突](skills/anime-character-3d/references/initial-views.md) · [视图模板](skills/anime-character-3d/assets/initial-views.template.json) |
 | G0、G2.5 | [辨识特征、完整粗模预演与最佳版本选择](skills/anime-character-3d/references/first-pass.md) |
 | G1–G2 | [测量、骨架与人体白模](skills/anime-character-3d/references/body.md) · [手足分节和试弯](skills/anime-character-3d/references/hands-feet.md) · [白模复核与返工定位](skills/anime-character-3d/references/g2-review.md) |
 | G3 | [脸、眼睛与分层发束](skills/anime-character-3d/references/face-hair.md) |
@@ -32,7 +33,7 @@
 
 通用流程可使用原生工程、测量记录和多角度截图。仅在需要时运行对应脚本，详见 [工具与格式说明](skills/anime-character-3d/references/tools.md)。
 
-在仓库根目录使用 Python 3.10 或更高版本。核心检查仅依赖标准库。新增[七项自动化检查](skills/anime-character-3d/references/automation.md)，其中图像工具另需选装依赖。
+在仓库根目录使用 Python 3.10 或更高版本。核心检查仅依赖标准库。新增[八项自动化检查](skills/anime-character-3d/references/automation.md)，其中图像工具另需选装依赖。
 
 ```sh
 cd skills/anime-character-3d

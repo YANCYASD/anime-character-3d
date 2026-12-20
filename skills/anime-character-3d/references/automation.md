@@ -2,7 +2,7 @@
 
 在技能目录用 Python 3.10+。输入是可交换的记录、图像或局部网格，无需切换建模软件。可用原生工具执行等效检查。以下数值均为演示，自行按图像线宽、输出尺寸和用途设定。JSON 使用 UTF-8。工具只评价所提供的证据，不会读懂角色身份或自动校准相机。
 
-七个新工具输出 JSON。退出 0 表示 pass 或仅完成统计的 measured，1 表示 fail，2 表示输入有误或缺依赖，3 表示 untested。有失败又有缺测时先处理失败。不要把 measured 或某一个工具返回 0 当作整个角色通过。图像检查可在独立环境运行 `python -m pip install Pillow numpy scipy`，仅采色时只需 Pillow。
+先运行[初始视图校验](initial-views.md)检查原画本身，再按范围选择其余检查。八个工具均输出 JSON 结果。退出 0 表示 pass 或仅完成统计的 measured，1 表示 fail，2 表示输入有误或缺依赖，3 表示 untested。有失败又有缺测时先处理失败。不要把 measured 或某一个工具返回 0 当作整个角色通过。图像检查可在独立环境运行 `python -m pip install Pillow numpy scipy`，仅采色时只需 Pillow。
 
 ## 1. 计划覆盖与测量
 

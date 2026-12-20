@@ -1,0 +1,58 @@
+{
+  "example": true,
+  "revision": "sheet-01",
+  "views": [
+    {
+      "id": "front",
+      "pose": "neutral",
+      "error_px": 2,
+      "spans": {
+        "width": 500,
+        "height": 1000,
+        "eye_to_floor": 860
+      }
+    },
+    {
+      "id": "side",
+      "pose": "neutral",
+      "error_px": 2,
+      "spans": {
+        "width": 220,
+        "height": 1000,
+        "eye_to_floor": 856
+      }
+    },
+    {
+      "id": "top",
+      "pose": "neutral",
+      "error_px": 2,
+      "spans": {
+        "width": 400,
+        "height": 352
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "eye-level",
+      "base": "front",
+      "target": "side",
+      "mode": "ratio",
+      "probe": "eye_to_floor",
+      "scale": "height",
+      "basis": "头部姿势相同，仅绕竖轴旋转",
+      "comparable": true
+    },
+    {
+      "id": "top-pitch",
+      "base": "front",
+      "side": "side",
+      "target": "top",
+      "mode": "pitch",
+      "degrees": 75,
+      "angle_error_deg": 2,
+      "basis": "同姿势、完整包围框、标准正侧视图、仅俯仰",
+      "comparable": true
+    }
+  ]
+}

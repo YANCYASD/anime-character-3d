@@ -12,6 +12,24 @@
       "fix": "",
       "retest": "",
       "remaining": "",
+      "aspect": "初始视图校验",
+      "projection_hypothesis": "",
+      "usable_regions": [],
+      "excluded_dimensions": [],
+      "uncertainty": "",
+      "next_check": ""
+    },
+    {
+      "stage": "G0",
+      "status": "untested",
+      "view": "",
+      "pose": "",
+      "baseline": "",
+      "observed": "",
+      "evidence": [],
+      "fix": "",
+      "retest": "",
+      "remaining": "",
       "aspect": "特征优先级与风险"
     },
     {
